@@ -1,0 +1,10 @@
+export { LoginPage } from './LoginPage';
+export { RegisterPage } from './RegisterPage';
+export { DashboardPage } from './DashboardPage';
+export { EmployeesPage } from './EmployeesPage';
+export { EmployeeDetailPage } from './EmployeeDetailPage';
+export { ProfilePage } from './ProfilePage';
+export { FeedbackPage } from './FeedbackPage';
+export { AbsencesPage } from './AbsencesPage';
+export { ApprovalsPage } from './ApprovalsPage';
+export { UserRolesPage } from './UserRolesPage';
